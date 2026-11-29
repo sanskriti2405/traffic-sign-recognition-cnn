@@ -1,0 +1,5 @@
+# Live demo (Streamlit Community Cloud)
+streamlit>=1.50
+tensorflow-cpu>=2.16
+numpy>=1.24
+pillow>=10.0

@@ -12,6 +12,11 @@
   <b>99.3% hold-out accuracy</b> · <b>43 classes</b> · <b>231K parameters (0.9 MB)</b>
 </p>
 
+<p align="center">
+  <a href="https://traffic-signs-sanskriti.streamlit.app"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open the live demo"/></a><br/>
+  <b><a href="https://traffic-signs-sanskriti.streamlit.app">▶ Try the live demo</a></b>: upload a photo of a sign and get the top-3 predictions
+</p>
+
 ---
 
 ## Overview
@@ -67,7 +72,10 @@ unzip -q gtsrb-german-traffic-sign.zip -d traffic_sign_data
 
 python train.py --data traffic_sign_data/Train     # trains and saves traffic_sign_model.h5
 python app.py                                      # launches the Gradio demo
+streamlit run demo/streamlit_app.py                # or the Streamlit demo (the live version)
 ```
+
+The live demo runs `demo/streamlit_app.py` on Streamlit Community Cloud with the trained `traffic_sign_model.h5` from the repo root. Any images placed in `demo/examples/` appear as one-click examples.
 
 ## ⚠️ Limitations and next steps
 
